@@ -1,22 +1,22 @@
 {
  "weekly": {
-  "acc": "0001193125-26-470961",
-  "filingDate": "2026-11-23",
-  "asOf": "2026-11-22",
-  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
-  "usdReserve": 37.3,
-  "usdCash": 10.9,
-  "buybackRemaining": 11.2
+  "acc": "0001193125-26-480940",
+  "filingDate": "2026-11-30",
+  "asOf": "2026-11-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+  "usdReserve": 37.1,
+  "usdCash": 8.106,
+  "buybackRemaining": 8.933
  },
- "btcHoldings": 851305.0,
+ "btcHoldings": 852500.0,
  "prefs": {
   "STRF": {
    "shares": 12840000,
    "notional": 12.84
   },
   "STRC": {
-   "shares": 75463743,
-   "notional": 75.46
+   "shares": 73147500,
+   "notional": 73.15
   },
   "STRE": {
    "shares": 7750000,
@@ -149,16 +149,32 @@
    "buybackRemaining": 11.2,
    "strcRepurchased": 2183747.0,
    "strcSold": 0
+  },
+  {
+   "asOf": "2026-11-29",
+   "btcHoldings": 852500.0,
+   "usdReserve": 37.1,
+   "usdCash": 8.106,
+   "buybackRemaining": 8.933,
+   "strcRepurchased": 2316243.0,
+   "strcSold": 0
   }
  ],
  "latest8K": {
-  "acc": "0001193125-26-470961",
-  "date": "2026-11-23",
+  "acc": "0001193125-26-480940",
+  "date": "2026-11-30",
   "form": "8-K",
   "items": "7.01,8.01",
-  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm"
+  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
  },
  "recentFilings": [
+  {
+   "acc": "0001193125-26-480940",
+   "date": "2026-11-30",
+   "form": "8-K",
+   "items": "7.01,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
+  },
   {
    "acc": "0001193125-26-470961",
    "date": "2026-11-23",
@@ -221,13 +237,6 @@
    "form": "FWP",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526443929/fwp_nov._2_2026.htm"
-  },
-  {
-   "acc": "0001050446-26-000060",
-   "date": "2026-11-02",
-   "form": "10-Q",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
   }
  ],
  "items": [
@@ -251,7 +260,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "dc08238147c5",
- "checkedDate": "2026-11-29",
- "generatedAt": "2026-11-29T07:55:16Z"
+ "version": "d55bd92bec5d",
+ "checkedDate": "2026-11-30",
+ "generatedAt": "2026-11-30T15:49:01Z"
 }

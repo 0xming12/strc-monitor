@@ -592,6 +592,84 @@
    "usdCash": 10.9,
    "usdReserve": 37.3,
    "weeklyMarkers": true
+  },
+  "0001193125-26-480940": {
+   "asOf": "2026-11-29",
+   "atm": {
+    "MSTR": {
+     "net": 22.8,
+     "notional": 0,
+     "shares": 254144.0
+    },
+    "STRC": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRD": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRF": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRK": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    }
+   },
+   "btc": {
+    "holdings": 852500.0,
+    "purchased": 1195.0,
+    "sold": 0
+   },
+   "buybackRemaining": 8.933,
+   "cashUses": [
+    {
+     "amount": 2.271,
+     "purpose": "repurchases of STRC Stock"
+    },
+    {
+     "amount": 0.487,
+     "purpose": "bitcoin purchases"
+    }
+   ],
+   "repurchases": {
+    "MSTR": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRC": {
+     "amount": 227.1,
+     "shares": 2316243.0
+    },
+    "STRD": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRF": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRK": {
+     "amount": 0,
+     "shares": 0
+    }
+   },
+   "reserveUses": [
+    {
+     "amount": 0.171,
+     "purpose": "the payment of dividends on its preferred stock"
+    }
+   ],
+   "usdAsOf": "2026-11-29",
+   "usdCash": 8.106,
+   "usdReserve": 37.1,
+   "weeklyMarkers": true
   }
  },
  "parserVersion": 4,
