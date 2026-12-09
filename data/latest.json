@@ -35,8 +35,8 @@
   "rate": 12.0,
   "rateFrom": "2026-12-01",
   "rateThrough": "2026-12-31",
-  "price": 90.54,
-  "priceDate": "2026-12-07"
+  "price": 89.79,
+  "priceDate": "2026-12-08"
  },
  "dividends": {
   "STRC": {
@@ -178,6 +178,13 @@
  },
  "recentFilings": [
   {
+   "acc": "0001959173-26-008676",
+   "date": "2026-12-08",
+   "form": "144",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008676/xsl144X01/primary_doc.xml"
+  },
+  {
    "acc": "0001193125-26-488929",
    "date": "2026-12-07",
    "form": "8-K",
@@ -239,13 +246,6 @@
    "form": "4",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526447181/xslF345X06/ownership.xml"
-  },
-  {
-   "acc": "0001959173-26-007714",
-   "date": "2026-11-04",
-   "form": "144",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326007714/xsl144X01/primary_doc.xml"
   }
  ],
  "items": [
@@ -269,7 +269,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "24edd2017936",
+ "version": "07f87b6d8479",
  "checkedDate": "2026-12-08",
- "generatedAt": "2026-12-08T07:55:24Z"
+ "generatedAt": "2026-12-09T04:55:17Z"
 }
