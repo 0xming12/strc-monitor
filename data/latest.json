@@ -1,22 +1,22 @@
 {
  "weekly": {
-  "acc": "0001193125-26-488929",
-  "filingDate": "2026-12-07",
-  "asOf": "2026-12-06",
-  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
-  "usdReserve": 37.0,
-  "usdCash": 8.135,
-  "buybackRemaining": 6.006
+  "acc": "0001193125-26-495265",
+  "filingDate": "2026-12-14",
+  "asOf": "2026-12-13",
+  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+  "usdReserve": 36.8,
+  "usdCash": 8.474,
+  "buybackRemaining": 12.9
  },
- "btcHoldings": 853000.0,
+ "btcHoldings": 853500.0,
  "prefs": {
   "STRF": {
    "shares": 12840000,
    "notional": 12.84
   },
   "STRC": {
-   "shares": 70114343,
-   "notional": 70.11
+   "shares": 66772533,
+   "notional": 66.77
   },
   "STRE": {
    "shares": 7750000,
@@ -35,8 +35,8 @@
   "rate": 12.0,
   "rateFrom": "2026-12-01",
   "rateThrough": "2026-12-31",
-  "price": 91.96,
-  "priceDate": "2026-12-11"
+  "price": 93.52,
+  "priceDate": "2026-12-14"
  },
  "dividends": {
   "STRC": {
@@ -167,16 +167,32 @@
    "buybackRemaining": 6.006,
    "strcRepurchased": 3033157.0,
    "strcSold": 0
+  },
+  {
+   "asOf": "2026-12-13",
+   "btcHoldings": 853500.0,
+   "usdReserve": 36.8,
+   "usdCash": 8.474,
+   "buybackRemaining": 12.9,
+   "strcRepurchased": 3341810.0,
+   "strcSold": 0
   }
  ],
  "latest8K": {
-  "acc": "0001193125-26-488929",
-  "date": "2026-12-07",
+  "acc": "0001193125-26-495265",
+  "date": "2026-12-14",
   "form": "8-K",
   "items": "7.01,8.01",
-  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
  },
  "recentFilings": [
+  {
+   "acc": "0001193125-26-495265",
+   "date": "2026-12-14",
+   "form": "8-K",
+   "items": "7.01,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
+  },
   {
    "acc": "0001959173-26-008753",
    "date": "2026-12-11",
@@ -239,13 +255,6 @@
    "form": "3",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526455407/xslF345X06/ownership.xml"
-  },
-  {
-   "acc": "0001193125-26-452693",
-   "date": "2026-11-09",
-   "form": "8-K",
-   "items": "7.01,8.01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/mstr-20261109.htm"
   }
  ],
  "items": [
@@ -269,7 +278,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "b8e720706537",
- "checkedDate": "2026-12-13",
- "generatedAt": "2026-12-13T13:56:20Z"
+ "version": "7e744bf2f715",
+ "checkedDate": "2026-12-14",
+ "generatedAt": "2026-12-14T22:22:50Z"
 }
