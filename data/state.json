@@ -818,6 +818,78 @@
     "through": "2027-01-31"
    },
    "weeklyMarkers": false
+  },
+  "0001193125-26-504333": {
+   "asOf": "2026-12-20",
+   "atm": {
+    "MSTR": {
+     "net": 629.5,
+     "notional": 0,
+     "shares": 10933462.0
+    },
+    "STRC": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRD": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRF": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    },
+    "STRK": {
+     "net": 0,
+     "notional": 0,
+     "shares": 0
+    }
+   },
+   "btc": {
+    "holdings": 855000.0,
+    "purchased": 1500.0,
+    "sold": 0
+   },
+   "buybackRemaining": 9.651,
+   "repurchases": {
+    "MSTR": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRC": {
+     "amount": 328.3,
+     "shares": 3530104.0
+    },
+    "STRD": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRF": {
+     "amount": 0,
+     "shares": 0
+    },
+    "STRK": {
+     "amount": 0,
+     "shares": 0
+    }
+   },
+   "reserveUses": [
+    {
+     "amount": 0.143,
+     "purpose": "the payment of dividends on its preferred stock"
+    },
+    {
+     "amount": 0.09,
+     "purpose": "the payment of interest on its convertible notes"
+    }
+   ],
+   "usdAsOf": "2026-12-20",
+   "usdCash": 10.8,
+   "usdReserve": 36.6,
+   "weeklyMarkers": true
   }
  },
  "parserVersion": 4,
