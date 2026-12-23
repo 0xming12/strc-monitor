@@ -35,8 +35,8 @@
   "rate": 12.0,
   "rateFrom": "2026-12-01",
   "rateThrough": "2026-12-31",
-  "price": 96.68,
-  "priceDate": "2026-12-21"
+  "price": 98.36,
+  "priceDate": "2026-12-22"
  },
  "dividends": {
   "STRC": {
@@ -203,6 +203,27 @@
  },
  "recentFilings": [
   {
+   "acc": "0001193125-26-506821",
+   "date": "2026-12-22",
+   "form": "4",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506821/xslF345X06/ownership.xml"
+  },
+  {
+   "acc": "0001193125-26-506825",
+   "date": "2026-12-22",
+   "form": "4",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506825/xslF345X06/ownership.xml"
+  },
+  {
+   "acc": "0001193125-26-506818",
+   "date": "2026-12-22",
+   "form": "4",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506818/xslF345X06/ownership.xml"
+  },
+  {
    "acc": "0001193125-26-504333",
    "date": "2026-12-21",
    "form": "8-K",
@@ -250,27 +271,6 @@
    "form": "8-K",
    "items": "7.01,8.01",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
-  },
-  {
-   "acc": "0001959173-26-008753",
-   "date": "2026-12-11",
-   "form": "144",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008753/xsl144X01/primary_doc.xml"
-  },
-  {
-   "acc": "0001193125-26-492054",
-   "date": "2026-12-09",
-   "form": "4",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml"
-  },
-  {
-   "acc": "0001959173-26-008676",
-   "date": "2026-12-08",
-   "form": "144",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008676/xsl144X01/primary_doc.xml"
   }
  ],
  "items": [
@@ -294,7 +294,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "cd8e9e1ff874",
+ "version": "5b94eca148a8",
  "checkedDate": "2026-12-22",
- "generatedAt": "2026-12-22T07:10:25Z"
+ "generatedAt": "2026-12-23T01:16:43Z"
 }
