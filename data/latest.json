@@ -49,15 +49,15 @@
   },
   "STRK": {
    "declaredThrough": "2026-12-31",
-   "status": "ok"
+   "status": "due"
   },
   "STRD": {
    "declaredThrough": "2026-12-31",
-   "status": "ok"
+   "status": "due"
   },
   "STRE": {
    "declaredThrough": "2026-12-31",
-   "status": "ok"
+   "status": "due"
   }
  },
  "buybackLowSince": null,
@@ -294,7 +294,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "040194ed0304",
- "checkedDate": "2026-12-23",
- "generatedAt": "2026-12-24T00:57:22Z"
+ "version": "97a2d777ebe0",
+ "checkedDate": "2026-12-24",
+ "generatedAt": "2026-12-24T07:20:46Z"
 }
