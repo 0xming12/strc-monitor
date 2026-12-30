@@ -35,8 +35,8 @@
   "rate": 12.0,
   "rateFrom": "2026-12-01",
   "rateThrough": "2026-12-31",
-  "price": 98.86,
-  "priceDate": "2026-12-29"
+  "price": 99.21,
+  "priceDate": "2026-12-30"
  },
  "dividends": {
   "STRC": {
@@ -294,7 +294,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "ca189baefb9d",
+ "version": "fb8ef41b523c",
  "checkedDate": "2026-12-30",
- "generatedAt": "2026-12-30T10:35:10Z"
+ "generatedAt": "2026-12-30T23:30:50Z"
 }
