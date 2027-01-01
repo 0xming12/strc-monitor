@@ -1,6 +1,8 @@
 {
  "coverageTier": "green",
  "notified": {
+  "div-STRD-2026-12-31": "2027-01-01",
+  "div-STRK-2026-12-31": "2027-01-01",
   "reserve-policy-0001193125-26-470961": "2026-11-26"
  },
  "parsed": {

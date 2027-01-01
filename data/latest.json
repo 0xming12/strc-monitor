@@ -33,8 +33,8 @@
  },
  "strc": {
   "rate": 12.0,
-  "rateFrom": "2026-12-01",
-  "rateThrough": "2026-12-31",
+  "rateFrom": "2027-01-01",
+  "rateThrough": "2027-01-31",
   "price": 99.3,
   "priceDate": "2026-12-31"
  },
@@ -49,15 +49,15 @@
   },
   "STRK": {
    "declaredThrough": "2026-12-31",
-   "status": "due"
+   "status": "late"
   },
   "STRD": {
    "declaredThrough": "2026-12-31",
-   "status": "due"
+   "status": "late"
   },
   "STRE": {
    "declaredThrough": "2026-12-31",
-   "status": "due"
+   "status": "late"
   }
  },
  "buybackLowSince": null,
@@ -289,12 +289,44 @@
      "text": "8-K 提到美元储备政策的调整。本周美元储备 37.3 亿、美元现金 10.9 亿美元（上周 47.5 亿、1.5 亿），两项合计 48.2 亿（上周 49.0 亿）。原文：On November 23, 2026, Strategy announced that its board of directors authorized management to reallocate up to $1.0 billion from the USD Reserve to USD Cash"
     }
    ]
+  },
+  {
+   "acc": "div-STRK-2026-12-31",
+   "date": "2027-01-01",
+   "form": "STRK 分红",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+   "rules": [
+    {
+     "tier": "orange",
+     "ev": "o_strk",
+     "text": "STRK 延付股息（没有按时宣告）：已宣告到 2026-12-31，之后没有新的宣告",
+     "auto": true,
+     "code": "分红宣告"
+    }
+   ]
+  },
+  {
+   "acc": "div-STRD-2026-12-31",
+   "date": "2027-01-01",
+   "form": "STRD 分红",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+   "rules": [
+    {
+     "tier": "yellow",
+     "ev": "y_strd",
+     "text": "STRD 停发股息（没有按时宣告）：已宣告到 2026-12-31，之后没有新的宣告",
+     "auto": true,
+     "code": "分红宣告"
+    }
+   ]
   }
  ],
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "9cddffe6dc4f",
- "checkedDate": "2026-12-31",
- "generatedAt": "2027-01-01T00:28:21Z"
+ "version": "f8f0e83cc98b",
+ "checkedDate": "2027-01-01",
+ "generatedAt": "2027-01-01T07:35:33Z"
 }
