@@ -292,7 +292,7 @@
   },
   {
    "acc": "div-STRK-2026-12-31",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "form": "STRK 分红",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
@@ -308,7 +308,7 @@
   },
   {
    "acc": "div-STRD-2026-12-31",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "form": "STRD 分红",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
@@ -326,7 +326,7 @@
  "secBaseline": "2026-11-16",
  "weeklyProblem": null,
  "warnings": [],
- "version": "f8f0e83cc98b",
- "checkedDate": "2027-01-01",
- "generatedAt": "2027-01-01T07:35:33Z"
+ "version": "0599918e1cdf",
+ "checkedDate": "2027-01-02",
+ "generatedAt": "2027-01-02T09:40:16Z"
 }
